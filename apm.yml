@@ -2,7 +2,7 @@
 # Licensed under the MIT license.
 name: hve-squad
 version: 0.22.0
-description: APM package for hve-core and squad together
+description: HVE Core and HVE Squad with an opt-in Squad Connection Setup agent for preview-before-confirm connection binding writes
 author: Microsoft
 # Which agent platforms to deploy to.
 # Resolution order: --target flag > this field > auto-detect from filesystem.
@@ -232,6 +232,7 @@ dependencies:
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-backlog-executor.agent.md
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-challenger.agent.md
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-coach.agent.md
+    - microsoft/hve-squad/squad-src/.github/agents/squad/squad-connection-setup.agent.md
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-connector-builder.agent.md
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-connector.agent.md
     - microsoft/hve-squad/squad-src/.github/agents/squad/squad-coordinator.agent.md
@@ -279,6 +280,7 @@ dependencies:
     - microsoft/hve-squad/squad-src/.github/instructions/squad/squad-state.instructions.md
     - microsoft/hve-squad/squad-src/.github/instructions/squad/squad-watch-mode.instructions.md
     - microsoft/hve-squad/squad-src/.github/prompts/squad/squad-coach.prompt.md
+    - microsoft/hve-squad/squad-src/.github/prompts/squad/squad-connection-setup.prompt.md
     - microsoft/hve-squad/squad-src/.github/prompts/squad/squad-connector-builder.prompt.md
     - microsoft/hve-squad/squad-src/.github/prompts/squad/squad-doctor.prompt.md
     - microsoft/hve-squad/squad-src/.github/prompts/squad/squad-document.prompt.md
